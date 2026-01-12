@@ -1,7 +1,7 @@
 # CISSP-Bootcamp
 ## Optional
-* All resources: https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/000CISSP-20250120-Class-resources.pdf
-* New quiz requires coupon code given in class
+* All resources: https://share.mindmanager.com/#publish/94KD2rM60DFklN4iSimopbdS-2OAZIZrQd_o2zEU
+* Day 2 New quiz requires coupon code given in class
 * https://expandingsecurity.com/product/cissp-killer-exam/
 ## 2025 / 2026
 * Do not think the exam is completely new - it is not.
@@ -21,9 +21,7 @@
 https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/CISSP-whole-Glossary2024.pdf
 
 * Readings:
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/99CISSP-reading-links2025.html
-
+https://share.mindmanager.com/#publish/NQOCR2kTTdEmkqQwQgyJspxkzRrNJC_lWthfilDR
 * Worksheets:
 
 https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/0CISSP-Activities20241223.pdf
@@ -40,20 +38,21 @@ https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/00CISSP-2Day_Bootcamp_Dean
 
 * Content Mindmaps:
 
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/2CISSP1.4K0721-RiskMAN-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/3CISSP1.3K0835-RiskASE-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/5CISSP5.2K0880-AccessCtrlSys-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/6CISSP4.1K0955-PenTesting-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/7CISSP7.5K0709-BCP-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/8CISSP6.1K0771-SDLC-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/9CISSP8.6K0781-VPN-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/91CISSP3.4K0942-Cryptology-DeanBushmiller.html
-
-https://20250120-cissp-orm.s3.us-east-2.amazonaws.com/92CISSP2.2K0681-Privacy-DeanBushmiller.html
+GRM
+https://share.mindmanager.com/#publish/1tFkyXtZKkfCt_DUc3Dn__KNmPTC9Nz3g2pLAdkZ
+GRC
+https://share.mindmanager.com/#publish/--npJytf7O7u26b605e-8V7IbRgGFYYW5CoCtPbu
+IAM
+https://share.mindmanager.com/#publish/zkLi9dybWW8Mn0myjNSfr7w9gvLYhkS_mZtH69_C
+ANT
+https://share.mindmanager.com/#publish/iA--pE2WZqcFfRlvIgkVUEPgTAQYJlJEDkmKo9MF
+OPS
+https://share.mindmanager.com/#publish/wo1SRFoDVydw9ZDGgUMvNsHajdbPISaCBV0V3sLp
+DEV
+https://share.mindmanager.com/#publish/uvL7shU6Ayyqx9iNSyqfdKZbMicAQA7c6fqVOwaz
+VPN
+https://share.mindmanager.com/#publish/2Pd0Ossz7wG7zbn8ljIc4abezfCuZsffBGIVqZym
+CRY
+https://share.mindmanager.com/#publish/R7QGV1MB3l-hd43GI5JyuCddl6dbYtN6EHwKFtV6
+KAS
+https://share.mindmanager.com/#publish/JaJbc8fVHIn6Q0t3NgUbroynWV5_pGUY4kELEqX4
